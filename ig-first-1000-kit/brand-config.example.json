@@ -1,0 +1,55 @@
+{
+  "brand": {
+    "name": "REPLACE_ME: your brand name",
+    "instagram": "REPLACE_ME_your_handle",
+    "product": "Hats",
+    "audience": "One sentence: who your hats are for"
+  },
+
+  "sources": [
+    { "handle": "REPLACE_ME_complementary_brand", "why": "same customer, different product (e.g. tees, sneakers, skate)" }
+  ],
+
+  "mining": {
+    "posts_per_brand": 8,
+    "max_post_age_days": 30,
+    "comment_pages_per_post": 4,
+    "include_likers": false,
+    "include_tagged": true,
+    "tagged_pages": 2,
+    "skip_giveaway_posts": true
+  },
+
+  "scoring": {
+    "keywords": ["hat", "hats", "cap", "caps", "beanie", "fitted", "snapback", "trucker", "need", "want", "where", "size", "restock", "drop", "colorway"],
+    "spam_patterns": [],
+    "exclude_handles": [],
+    "exclude_name_patterns": ["shop", "store", "boutique", "official", "agency", "marketing", "media", "promo", "wholesale"],
+    "exclude_verified": true,
+    "exclude_private": false,
+    "exclude_business": true,
+    "recent_days": 7,
+    "weights": {
+      "tag": 35,
+      "extra_tag": 10,
+      "comment_first": 20,
+      "comment_extra_post": 12,
+      "quality": 10,
+      "keyword": 5,
+      "like": 4,
+      "multi_brand": 10,
+      "recent": 5
+    },
+    "tiers": { "A": 50, "B": 30, "C": 15 }
+  },
+
+  "follow": {
+    "daily_cap": 25,
+    "tiers": "AB",
+    "stale_after_days": 7,
+    "max_list_pages": 40
+  },
+
+  "max_spend_usd": 2,
+  "retention_days": 30
+}

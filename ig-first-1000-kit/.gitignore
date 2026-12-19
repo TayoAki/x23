@@ -1,0 +1,25 @@
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+
+# User configuration (brand handle, sources)
+brand-config.json
+
+# Handle data: run outputs, follow tracker, do-not-follow list
+output/
+state/
+memory/
+suppression.csv
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log

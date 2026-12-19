@@ -1,0 +1,17 @@
+{
+  "code": 200,
+  "message": "Request successful (mock)",
+  "data": {
+    "data": {
+      "count": 4,
+      "total": 4,
+      "items": [
+        { "code": "TAG1", "taken_at": __UNIX_DAYS_AGO_3__, "caption": { "text": "new tee from @testbrand_tees" }, "user": { "username": "tagger_mia", "full_name": "Mia", "is_private": false, "is_verified": false, "account_type": 1, "id": "u11" } },
+        { "code": "TAG2", "taken_at": __UNIX_DAYS_AGO_4__, "caption": { "text": "restocked at our store" }, "user": { "username": "biz.reseller", "full_name": "Reseller", "is_private": false, "is_verified": false, "account_type": 2, "id": "u12" } },
+        { "code": "TAG3", "taken_at": __UNIX_DAYS_AGO_100__, "caption": { "text": "old post" }, "user": { "username": "old_tagger", "full_name": "Old", "is_private": false, "is_verified": false, "account_type": 1, "id": "u13" } },
+        { "code": "TAG4", "taken_at": __UNIX_DAYS_AGO_2__, "caption": { "text": "repost" }, "user": { "username": "testbrand_tees", "full_name": "Test Brand Tees", "is_private": false, "is_verified": true, "account_type": 2, "id": "b1" } }
+      ]
+    },
+    "pagination_token": ""
+  }
+}

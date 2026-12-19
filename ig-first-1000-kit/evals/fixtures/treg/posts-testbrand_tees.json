@@ -1,0 +1,11 @@
+{
+  "output": {
+    "posts": [
+      { "code": "TEES1", "caption": "New drop: heavyweight tee in olive", "comments": 30, "likes": 900, "kind": "photo", "owner": "testbrand_tees", "taken_at": "__DAYS_AGO_2__T12:00:00Z", "url": "https://www.instagram.com/p/TEES1/" },
+      { "code": "TEES2", "caption": "GIVEAWAY! Tag 3 friends to enter and win a full fit", "comments": 400, "likes": 2000, "kind": "photo", "owner": "testbrand_tees", "taken_at": "__DAYS_AGO_5__T12:00:00Z", "url": "https://www.instagram.com/p/TEES2/" },
+      { "code": "TEES3", "caption": "Restock friday", "comments": 12, "likes": 300, "kind": "video", "owner": "testbrand_tees", "taken_at": "__DAYS_AGO_9__T12:00:00Z", "url": "https://www.instagram.com/p/TEES3/" },
+      { "code": "TEES4", "caption": "Throwback to our first store", "comments": 50, "likes": 700, "kind": "photo", "owner": "testbrand_tees", "taken_at": "__DAYS_AGO_60__T12:00:00Z", "url": "https://www.instagram.com/p/TEES4/" }
+    ]
+  },
+  "_treg": { "served_by": "mock.instagram.user.posts", "outcome": "hit" }
+}

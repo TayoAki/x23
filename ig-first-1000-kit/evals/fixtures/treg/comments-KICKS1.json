@@ -1,0 +1,11 @@
+{
+  "output": {
+    "comments": [
+      { "id": "c401", "text": "These with a fitted cap are clean", "created_at": __UNIX_DAYS_AGO_1__, "user": { "username": "streetfit.daily", "full_name": "Street Fit", "is_private": false, "is_verified": false, "id": "u5" } },
+      { "id": "c402", "text": "Where can I buy these", "created_at": __UNIX_DAYS_AGO_1__, "user": { "username": "newfan_ray", "full_name": "Ray", "is_private": false, "is_verified": false, "id": "u8" } },
+      { "id": "c403", "text": "clean!", "created_at": __UNIX_DAYS_AGO_1__, "user": { "username": "ourhatco", "full_name": "Our Hat Co", "is_private": false, "is_verified": false, "id": "u9" } }
+    ],
+    "count": 3,
+    "next_cursor": null
+  }
+}

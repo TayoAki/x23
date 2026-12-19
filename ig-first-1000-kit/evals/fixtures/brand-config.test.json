@@ -1,0 +1,19 @@
+{
+  "brand": { "name": "Our Hat Co", "instagram": "ourhatco", "product": "Hats", "audience": "Test audience" },
+  "sources": [
+    { "handle": "testbrand_tees", "why": "tees" },
+    { "handle": "testbrand_kicks", "why": "sneakers" }
+  ],
+  "mining": { "posts_per_brand": 8, "max_post_age_days": 30, "comment_pages_per_post": 4, "include_likers": false, "include_tagged": true, "tagged_pages": 2, "skip_giveaway_posts": true },
+  "scoring": {
+    "keywords": ["hat", "hats", "cap", "caps", "beanie", "fitted", "need", "want", "where", "size", "restock"],
+    "exclude_name_patterns": ["shop", "store", "boutique", "official", "agency", "marketing", "media", "promo", "wholesale"],
+    "exclude_verified": true,
+    "exclude_private": false,
+    "exclude_business": true,
+    "recent_days": 7
+  },
+  "follow": { "daily_cap": 25, "tiers": "AB", "stale_after_days": 7, "max_list_pages": 40 },
+  "max_spend_usd": 1,
+  "retention_days": 30
+}

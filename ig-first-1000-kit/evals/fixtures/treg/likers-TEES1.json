@@ -1,0 +1,15 @@
+{
+  "output": {
+    "found": true,
+    "data": {
+      "likers": [
+        { "username": "cap.collector", "displayName": "C C", "private": false, "verified": false, "userId": "u2" },
+        { "username": "lurker_two", "displayName": "L Two", "private": true, "verified": false, "userId": "u10" },
+        { "username": "hatfan_jules", "displayName": "Jules", "private": false, "verified": false, "userId": "u1" }
+      ],
+      "totalLikes": 900
+    }
+  },
+  "provider": "AnyAPI",
+  "costUsd": 0.00105
+}

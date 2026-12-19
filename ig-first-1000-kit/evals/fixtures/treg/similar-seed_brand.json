@@ -1,0 +1,15 @@
+{
+  "code": 200,
+  "data": {
+    "data": {
+      "count": 5,
+      "items": [
+        { "username": "brand_mid_one", "full_name": "Brand Mid One", "id": "s1", "is_private": false, "is_verified": false },
+        { "username": "brand_mid_two", "full_name": "Brand Mid Two", "id": "s2", "is_private": false, "is_verified": true },
+        { "username": "brand_tiny", "full_name": "Brand Tiny", "id": "s3", "is_private": false, "is_verified": false },
+        { "username": "brand_private", "full_name": "Brand Private", "id": "s4", "is_private": true, "is_verified": false },
+        { "username": "brand_huge", "full_name": "Brand Huge", "id": "s5", "is_private": false, "is_verified": true }
+      ]
+    }
+  }
+}

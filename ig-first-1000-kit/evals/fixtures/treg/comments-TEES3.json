@@ -1,0 +1,11 @@
+{
+  "output": {
+    "comments": [
+      { "id": "c301", "text": "Restock please, size L", "created_at": __UNIX_DAYS_AGO_8__, "user": { "username": "hatfan_jules", "full_name": "Jules", "is_private": false, "is_verified": false, "id": "u1" } },
+      { "id": "c302", "text": "nice", "created_at": __UNIX_DAYS_AGO_8__, "user": { "username": "quiet.lurker", "full_name": "Q", "is_private": true, "is_verified": false, "id": "u6" } },
+      { "id": "c303", "text": "Great tee", "created_at": __UNIX_DAYS_AGO_8__, "user": { "username": "capshop_wholesale", "full_name": "Cap Shop", "is_private": false, "is_verified": false, "id": "u7" } }
+    ],
+    "count": 3,
+    "next_cursor": null
+  }
+}
